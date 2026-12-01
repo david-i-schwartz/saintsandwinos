@@ -21,8 +21,8 @@ content:
     view:
       fields: [date, venue, city]
       primary: venue
-      sort: date
-      order: desc
+      sort: [date]
+      default: { sort: date, order: desc }
     fields:
       - name: date
         label: Date of the show
@@ -131,7 +131,8 @@ content:
     view:
       fields: [title, plays]
       primary: title
-      sort: order
+      sort: [order]
+      default: { sort: order, order: asc }
     fields:
       - name: title
         label: Name
@@ -191,7 +192,8 @@ content:
     view:
       fields: [title, menu]
       primary: title
-      sort: menu_order
+      sort: [menu_order]
+      default: { sort: menu_order, order: asc }
     fields:
       - name: title
         label: Page title
