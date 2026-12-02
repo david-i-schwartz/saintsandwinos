@@ -1,5 +1,5 @@
 {%- assign s = site.data.settings -%}
-{%- assign nets = "bandcamp,instagram,facebook,youtube,tiktok,twitch,spotify" | split: "," -%}
+{%- assign nets = "facebook,instagram,youtube,bandcamp,tiktok,twitch,spotify" | split: "," -%}
 {%- capture social_items -%}
   {%- for n in nets -%}
     {%- assign social_raw = s[n] -%}
