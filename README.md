@@ -52,8 +52,8 @@ Every save is kept. If something looks wrong, tell Dave: any change can be undon
 | Photo sets (Photos page) | `_data/photos.yml` (title, date, photos, credit); the pictures live in `photos/band/` |
 | Old addresses `/audio/` and `/watch/` | `redirects/` forwards them to the Music page |
 | Built-in headings, buttons and messages | `_data/words.yml`. Templates fall back to the original wording when a value is empty. |
-| Links, email, logo, tagline | `_data/settings.yml` |
-| Photos | `photos/band/` (photo sets), `photos/members/` (member photos), `photos/gear/` (gear photos), `photos/site/` (logo, home photo). Anything uploaded straight to `photos/` or another folder still shows on the Photos page, under "More photos" once there are sets. |
+| Links, email, logo, tagline, link-preview picture (`share_image`, used for og:image before the home photo and logo) | `_data/settings.yml` |
+| Photos | `photos/band/` (photo sets), `photos/members/` (member photos), `photos/gear/` (gear photos), `photos/site/` (logo, home photo, link-preview picture). Anything uploaded straight to `photos/` or another folder still shows on the Photos page, under "More photos" once there are sets. |
 | The look (don't let anyone else touch it) | `_layouts/`, `_includes/`, `assets/` |
 | Wiring | `_config.yml`, `.pages.yml` |
 

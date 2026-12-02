@@ -11,7 +11,7 @@
   {%- capture page_title %}{{ page.title }} · {{ site.title }}{% endcapture -%}
 {%- endif -%}
 {%- assign desc = page.one_liner | default: s.tagline | default: site.description -%}
-{%- assign share_img = page.photo | default: s.hero_photo | default: s.logo -%}
+{%- assign share_img = page.photo | default: s.share_image | default: s.hero_photo | default: s.logo -%}
 <title>{{ page_title | escape }}</title>
 <meta name="description" content="{{ desc | strip_html | escape }}">
 <meta property="og:site_name" content="{{ site.title | escape }}">

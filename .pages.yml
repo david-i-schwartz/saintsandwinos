@@ -341,6 +341,12 @@ content:
         type: image
         options:
           path: photos/site
+      - name: share_image
+        label: Picture shown when someone shares a link to the site (square works best)
+        description: "Used by Facebook, texts and other apps for the link preview. The photo must be under 3 MB. After it shows here, tap Save."
+        type: image
+        options:
+          path: photos/site
       - name: latest_release
         label: Name of our latest release
         type: string
