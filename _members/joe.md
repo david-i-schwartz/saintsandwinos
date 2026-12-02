@@ -2,6 +2,6 @@
 title: Joe
 plays: Vocals & guitar
 order: 1
-one_liner: Test
+one_liner: I'm Joe!
 ---
-Bio coming soon.
+He formed the band!
