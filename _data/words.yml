@@ -1,7 +1,3 @@
-# Edited in Pages CMS under "Wording". These are the headings, buttons
-# and little messages built into the pages. Empty a box and the
-# original wording comes back.
-
 everywhere:
   menu_button: Menu
   close_button: Close
@@ -11,7 +7,6 @@ everywhere:
   bandcamp_heading: Hear it first
   bandcamp_text: Follow us on Bandcamp and you'll get an email when new music drops.
   bandcamp_button: Follow on Bandcamp
-
 home:
   next_show: Next show
   all_shows_button: All shows →
@@ -20,7 +15,6 @@ home:
   listen_heading: Listen
   listen_text: Stream it free on Bandcamp. Buying it there keeps the van running.
   listen_button: Bandcamp →
-
 shows:
   upcoming: Upcoming
   nothing_booked: Nothing booked right now. Check back soon.
@@ -33,7 +27,6 @@ shows:
   gear_link: See our gear →
   email_button: Email the band
   contact_button: Get in touch
-
 music:
   listen_heading: Listen
   watch_heading: Watch
@@ -41,7 +34,6 @@ music:
   no_releases: Recordings coming soon.
   no_videos: Videos coming soon.
   more_button: More on YouTube →
-
 members:
   rig_heading: The rig
   no_gear: Gear list coming soon.
@@ -50,22 +42,18 @@ members:
   photos_heading: More photos
   previous: ← prev
   next: next →
-
 photos:
   no_photos: Photos coming soon.
   more_heading: More photos
-
 contact:
   email_heading: Email the band
   email_button: Write to us
   socials_heading: Or find us here
-  socials_heading_no_email: Find us on
+  socials_heading_no_email: Find us on https://www.facebook.com/profile.php?id=61596873426803
   nothing_yet: Contact details coming soon.
-
 merch:
   shop_button: Shop merch →
   coming_soon: Merch is on the way. Check back soon.
-
 missing_page:
   heading: Wrong turn
   text: That page doesn't exist (or it moved).
