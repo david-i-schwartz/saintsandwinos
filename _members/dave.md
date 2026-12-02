@@ -9,6 +9,8 @@ gear:
   - 1990s Tama Granstar Custom Set
   - Many Roto-toms
   - LP first-edition Gajate Bracket + banged up cowbell -- more cowbell ;-)
+gear_photos:
+  - /photos/gear/IMG_20250420_202202819_HDR.jpg
 influences: Iron Maiden, Led Zeppelin, Black Sabbath, Dio
 ---
 Dave plays drums and percussion for Saints & Winos, with no click track and no safety net.
