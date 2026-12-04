@@ -17,13 +17,18 @@ layout: default
 {%- assign gear_n = page.gear | size -%}
 {%- assign infl_len = page.influences | size -%}
 {%- assign line_len = page.one_liner | size -%}
-{%- comment -%} Extra photos and gear photos: lists of image paths from Pages CMS. {%- endcomment -%}
+{%- comment -%} Extra photos and gear photos: lists of image paths from Pages CMS.
+  A "More photos" picture that is also the main Photo is skipped, so a member can
+  pick one of them as their main photo without it showing twice. {%- endcomment -%}
+{%- assign more_n = 0 -%}
 {%- capture more_photos -%}
   {%- for ph in page.photos -%}
+    {%- if ph == page.photo -%}{%- continue -%}{%- endif -%}
     {%- include safe-img.html path=ph -%}
           {%- assign ph_len = safe_img | size -%}
-    {%- if ph_len > 0 %}
-      <li><a href="{{ safe_img | relative_url | escape }}"><img src="{{ safe_img | relative_url | escape }}" alt="{{ page.title | escape }}, photo {{ forloop.index }}" loading="lazy"></a></li>
+    {%- if ph_len > 0 -%}
+      {%- assign more_n = more_n | plus: 1 %}
+      <li><a href="{{ safe_img | relative_url | escape }}"><img src="{{ safe_img | relative_url | escape }}" alt="{{ page.title | escape }}, photo {{ more_n }}" loading="lazy"></a></li>
     {%- endif -%}
   {%- endfor -%}
 {%- endcapture -%}
