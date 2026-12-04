@@ -8,7 +8,7 @@ photos:
   - /photos/members/BassGaze.jpg
   - /photos/members/BlueDream.jpg
   - /photos/members/RedDream.jpg
-one_liner: Peace through triumphant catharsis
+one_liner: Peace through metanoia
 influences: >-
   Rush, Black Sabbath, Dream Theater, The Who, Helloween, The Velvet
   Underground, Phish, Iron Maiden
