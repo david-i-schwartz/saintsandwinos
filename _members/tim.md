@@ -8,7 +8,7 @@ photos:
   - /photos/members/BassGaze.jpg
   - /photos/members/BlueDream.jpg
   - /photos/members/RedDream.jpg
-one_liner: The whisper in the wind can scream the loudest.
+one_liner: The whisper in the wind can scream the loudest
 influences: >-
   Rush, Black Sabbath, Dream Theater, The Who, Helloween, The Velvet
   Underground, Phish, Iron Maiden
