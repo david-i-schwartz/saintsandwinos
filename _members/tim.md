@@ -2,13 +2,13 @@
 title: "Tim "
 plays: Bass Guitar
 order: 2
-photo: /photos/members/IMG_1894.JPG
+photo: /photos/members/RedNightmare.jpg
 photos:
-  - /photos/members/RedNightmare.jpg
   - /photos/members/BassGaze.jpg
   - /photos/members/BlueDream.jpg
   - /photos/members/RedDream.jpg
-one_liner: Peace through metanoia
+  - /photos/members/20231202-IMG_9917.jpg
+one_liner: Peace through tyranny
 influences: >-
   Rush, Black Sabbath, Dream Theater, The Who, Helloween, The Velvet
   Underground, Phish, Iron Maiden
